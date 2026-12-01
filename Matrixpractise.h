@@ -15,3 +15,4 @@ void MatrixInverse3X3(float* matrixA,float* matrixB,float* result);
 
 void MatrixPseudoInverse3X3(float* matrixA,float* matrixB,float* result);
 
+void maElementwise
